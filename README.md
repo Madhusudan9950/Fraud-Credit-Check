@@ -143,12 +143,9 @@ Final credit approval decisions must always involve human judgment and instituti
 
 👤 Author & Contact
 
-Name: Ravi Kiran Ediga
+Name: Madhusudan Sharma
 Role: Aspiring Data Scientist / Machine Learning Engineer
 
-GitHub: https://github.com/ravikiranediga
-
-LinkedIn: https://www.linkedin.com/in/ravikiranediga
 
 ⭐ Final Note
 
